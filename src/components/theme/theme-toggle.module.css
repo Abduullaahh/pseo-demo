@@ -1,0 +1,35 @@
+.group {
+  display: inline-flex;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-default);
+  background: var(--bg-surface-muted);
+  padding: 3px;
+  gap: 2px;
+}
+
+.toggle {
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  padding: 0.35rem 0.55rem;
+  border-radius: calc(var(--radius-md) - 4px);
+  cursor: pointer;
+  font-family: inherit;
+  transition:
+    background 0.15s ease,
+    color 0.15s ease;
+}
+
+.toggle:hover {
+  color: var(--text-primary);
+  background: var(--surface-card-hover);
+}
+
+.toggle[data-active="true"] {
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-card);
+}

@@ -1,0 +1,221 @@
+/* -------------------------------------------------------------------------- */
+/* Semantic theme tokens — use these in components via var(--token-name)      */
+/* -------------------------------------------------------------------------- */
+
+:root {
+  color-scheme: light;
+  --bg-page: #f1f5f9;
+  --bg-elevated: #ffffff;
+  --bg-surface-muted: #f8fafc;
+  --bg-code-inline: #e2e8f0;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-inverse: #f8fafc;
+  --border-subtle: #e2e8f0;
+  --border-default: #cbd5e1;
+  --border-strong: #94a3b8;
+  --link: #2563eb;
+  --link-hover: #1d4ed8;
+  --link-visited: #6d28d9;
+  --accent-danger: #dc2626;
+  --accent-warm: #ea580c;
+  --surface-card: #ffffff;
+  --surface-card-hover: #f8fafc;
+  --surface-intro-curiosity-a: #f8fafc;
+  --surface-intro-curiosity-b: #eef2ff;
+  --shadow-card: 0 10px 40px rgba(15, 23, 42, 0.08);
+  --shadow-card-hover: 0 14px 48px rgba(15, 23, 42, 0.12);
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --focus-ring: 0 0 0 3px rgba(37, 99, 235, 0.35);
+  --btn-primary-bg: #0f172a;
+  --btn-primary-bg-hover: #020617;
+  --btn-primary-text: #f8fafc;
+}
+
+/* System dark — only when user has not forced light */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg-page: #0b0f14;
+    --bg-elevated: #121826;
+    --bg-surface-muted: #161d2a;
+    --bg-code-inline: #1e293b;
+    --text-primary: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --text-inverse: #0f172a;
+    --border-subtle: #1e293b;
+    --border-default: #334155;
+    --border-strong: #475569;
+    --link: #60a5fa;
+    --link-hover: #93c5fd;
+    --link-visited: #c4b5fd;
+    --accent-danger: #f87171;
+    --accent-warm: #fb923c;
+    --surface-card: #141b27;
+    --surface-card-hover: #1a2333;
+    --surface-intro-curiosity-a: #141b27;
+    --surface-intro-curiosity-b: #1a1f35;
+    --shadow-card: 0 12px 48px rgba(0, 0, 0, 0.45);
+    --shadow-card-hover: 0 16px 56px rgba(0, 0, 0, 0.55);
+    --focus-ring: 0 0 0 3px rgba(96, 165, 250, 0.45);
+    --btn-primary-bg: #e2e8f0;
+    --btn-primary-bg-hover: #f1f5f9;
+    --btn-primary-text: #0f172a;
+  }
+}
+
+html[data-theme="light"] {
+  color-scheme: light;
+  --bg-page: #f1f5f9;
+  --bg-elevated: #ffffff;
+  --bg-surface-muted: #f8fafc;
+  --bg-code-inline: #e2e8f0;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-inverse: #f8fafc;
+  --border-subtle: #e2e8f0;
+  --border-default: #cbd5e1;
+  --border-strong: #94a3b8;
+  --link: #2563eb;
+  --link-hover: #1d4ed8;
+  --link-visited: #6d28d9;
+  --accent-danger: #dc2626;
+  --accent-warm: #ea580c;
+  --surface-card: #ffffff;
+  --surface-card-hover: #f8fafc;
+  --surface-intro-curiosity-a: #f8fafc;
+  --surface-intro-curiosity-b: #eef2ff;
+  --shadow-card: 0 10px 40px rgba(15, 23, 42, 0.08);
+  --shadow-card-hover: 0 14px 48px rgba(15, 23, 42, 0.12);
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --focus-ring: 0 0 0 3px rgba(37, 99, 235, 0.35);
+  --btn-primary-bg: #0f172a;
+  --btn-primary-bg-hover: #020617;
+  --btn-primary-text: #f8fafc;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-page: #0b0f14;
+  --bg-elevated: #121826;
+  --bg-surface-muted: #161d2a;
+  --bg-code-inline: #1e293b;
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-inverse: #0f172a;
+  --border-subtle: #1e293b;
+  --border-default: #334155;
+  --border-strong: #475569;
+  --link: #60a5fa;
+  --link-hover: #93c5fd;
+  --link-visited: #c4b5fd;
+  --accent-danger: #f87171;
+  --accent-warm: #fb923c;
+  --surface-card: #141b27;
+  --surface-card-hover: #1a2333;
+  --surface-intro-curiosity-a: #141b27;
+  --surface-intro-curiosity-b: #1a1f35;
+  --shadow-card: 0 12px 48px rgba(0, 0, 0, 0.45);
+  --shadow-card-hover: 0 16px 56px rgba(0, 0, 0, 0.55);
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --focus-ring: 0 0 0 3px rgba(96, 165, 250, 0.45);
+  --btn-primary-bg: #e2e8f0;
+  --btn-primary-bg-hover: #f1f5f9;
+  --btn-primary-text: #0f172a;
+}
+
+html {
+  height: 100%;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  color: var(--text-primary);
+  background: var(--bg-page);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+  border-radius: var(--radius-sm);
+}
+
+/* Layout shell: readable column on tinted page bg */
+.appFrame {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.appBar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.65rem 1.25rem;
+  border-bottom: 1px solid var(--border-subtle);
+  background: color-mix(in srgb, var(--bg-elevated) 88%, transparent);
+  backdrop-filter: blur(10px);
+}
+
+.appBarBrand {
+  font-weight: 650;
+  font-size: 0.95rem;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+.appBarBrand:hover {
+  color: var(--link);
+}
+
+.appMain {
+  flex: 1;
+}
+
+.monoInline {
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 0.9em;
+  padding: 0.12em 0.4em;
+  border-radius: 6px;
+  background: var(--bg-code-inline);
+  color: var(--text-primary);
+}
