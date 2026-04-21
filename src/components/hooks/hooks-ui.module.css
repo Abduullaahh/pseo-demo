@@ -130,7 +130,13 @@
 }
 
 .hookItem {
-  padding-left: 0.35rem;
+  padding: 1rem 1.05rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  background: var(--surface-card);
+  box-shadow: var(--shadow-card);
+  position: relative;
+  padding-left: 2.85rem;
 }
 
 .hookQuote {
@@ -139,6 +145,24 @@
   font-weight: 550;
   margin: 0 0 0.35rem;
   color: var(--text-primary);
+}
+
+.hookItem::before {
+  content: counter(list-item);
+  position: absolute;
+  left: 0.95rem;
+  top: 0.95rem;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--text-primary);
+  background: var(--bg-surface-muted);
+  border: 1px solid var(--border-subtle);
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
 }
 
 .hookMeta {
@@ -166,6 +190,12 @@
   padding: 1rem 1.15rem;
   background: var(--surface-card);
   box-shadow: var(--shadow-card);
+}
+
+.workedCard:hover {
+  border-color: var(--border-default);
+  background: var(--surface-card-hover);
+  box-shadow: var(--shadow-card-hover);
 }
 
 .workedContext {
@@ -231,9 +261,9 @@
 }
 
 .pageShell {
-  width: min(960px, 100%);
+  width: min(var(--container), 100%);
   margin: 0 auto;
-  padding: 2.25rem 1.25rem 4rem;
+  padding: 2rem 1.25rem 4rem;
 }
 
 .pageShellInner {

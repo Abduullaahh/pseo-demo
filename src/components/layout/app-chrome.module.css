@@ -11,8 +11,11 @@
   padding: 0.35rem 0.5rem;
   border-radius: var(--radius-sm);
   text-decoration: none;
+  border: 1px solid transparent;
 }
 
 .navLink:hover {
   color: var(--link);
+  border-color: var(--border-subtle);
+  background: var(--bg-surface-muted);
 }
